@@ -1,0 +1,5 @@
+data/*
+!data/paderborn_records.txt
+outputs/
+__pycache__/
+*.pyc

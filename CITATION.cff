@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "Comparing Physics-Informed Data and Unsupervised Adaptation for Cross-Speed Fault Diagnosis"
+authors:
+  - family-names: Sun
+    given-names: Pu
+  - family-names: Alvarez Funcke
+    given-names: Iley
+  - family-names: Han
+    given-names: Jihui
+  - family-names: Archenti
+    given-names: Andreas
+license: MIT
